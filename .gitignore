@@ -1,0 +1,5 @@
+.env*
+*.pem
+*.pfx
+*.key
+*.akasico
