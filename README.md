@@ -49,7 +49,7 @@ Este ejemplo guarda un personaje y una viñeta, los relaciona y busca las viñet
 | Akásico Nano | Placas pequeñas, como Arduino | Previsto |
 | AkasicoManager | Administrar las bases de todas las ediciones. Irá incluido con Server y también se venderá aparte | En desarrollo |
 
-Son productos de pago y se venderán solo en [croket.store](https://croket.store). **Todavía no están a la venta.** Este repositorio contiene la documentación y algunos plugins y conectores para usar Akásico desde otros programas.
+Son productos de pago y se venderán solo en croket.store. **Todavía no están a la venta.** Este repositorio contiene la documentación y algunos plugins y conectores para usar Akásico desde otros programas.
 
 El mismo motor servirá de base para soluciones a medida:
 
@@ -151,7 +151,7 @@ This example stores a character and a panel, links them, and finds Kora's panels
 | Akásico Nano | Small boards such as Arduino | Planned |
 | AkasicoManager | Managing the databases of every edition. It will be included with Server and also sold separately | In development |
 
-They are paid products and will be sold only at [croket.store](https://croket.store). **They are not on sale yet.** This repository holds the documentation and a few plugins and connectors for using Akásico from other programs.
+They are paid products and will be sold only at croket.store. **They are not on sale yet.** This repository holds the documentation and a few plugins and connectors for using Akásico from other programs.
 
 The same engine will be the base for tailored solutions:
 
